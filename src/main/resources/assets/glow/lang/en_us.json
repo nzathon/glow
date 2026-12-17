@@ -1,0 +1,7 @@
+{
+  "key.glow.cycle_mode": "Cycle Glow Style",
+  "glow.mode.box_fill": "Box + Glow Fill",
+  "glow.mode.box_only": "Outline Only",
+  "glow.mode.off": "Off",
+  "glow.message.mode": "Glow Style: %s"
+}

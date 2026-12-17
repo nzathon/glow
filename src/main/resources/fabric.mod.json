@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "glow",
+  "version": "${version}",
+  "name": "Glow Fix",
+  "description": "Disables broken vanilla entity_outline post-processing and replaces glowing entities with a clean, GLES-safe 3D highlight visible through walls.",
+  "authors": [
+    "nzathon"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nzathon.glow.GlowModClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "glow.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
